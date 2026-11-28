@@ -13,8 +13,9 @@
 
   const RW = {
     // Page, menu and language switch
-    'MOTA — Book a Moto or Car Ride in Rwanda | Drive & Earn': 'MOTA — Tega moto cyangwa imodoka mu Rwanda | Twara, winjize amafaranga',
+    'MOTA — Moto & Car Rides and House Moving in Rwanda': 'MOTA — Ingendo za moto n\'imodoka no kwimuka mu Rwanda',
     'Book a moto or car ride in Kigali and across Rwanda with MOTA. Free rider sign-up, live trip tracking and a driver wallet. Works in your browser or on Android.': 'Tega moto cyangwa imodoka i Kigali no mu Rwanda hose ukoresheje MOTA. Kwiyandikisha ku mugenzi ni ubuntu, ukurikirana urugendo rwawe, kandi umushoferi agira ikofi. Ikora muri mushakisha cyangwa kuri Android.',
+    'Get a moto or car ride in Kigali, or move house with MOTA HomeMove: the right truck, loaders and a clear price before moving day. Free sign-up. Works in your browser or on Android.': 'Bona urugendo rwa moto cyangwa imodoka i Kigali, cyangwa wimuke na MOTA HomeMove: ikamyo ikwiye, abakozi bapakira n\'igiciro gisobanutse mbere y\'umunsi wo kwimuka. Kwiyandikisha ni ubuntu. Ikora muri mushakisha cyangwa kuri Android.',
     'Skip to content': 'Jya ku bikubiyemo',
     'MOTA home': 'Ahabanza ha MOTA',
     'Open navigation': 'Fungura menu',
@@ -40,6 +41,43 @@
     'Any phone or computer · nothing to install': 'Telefoni cyangwa mudasobwa iyo ari yo yose · nta kintu ushyiramo',
     'One app for riders and drivers. Open it in your browser, or install it on your phone.': 'Porogaramu imwe y\'abagenzi n\'abashoferi. Yifungurire muri mushakisha, cyangwa uyishyire kuri telefoni yawe.',
     'Open the web app': 'Fungura porogaramu yo kuri mushakisha',
+
+    // Hero (rides + house moving) and MOTA HomeMove section
+    'MOTA / RIDES & HOUSE MOVING IN RWANDA': 'MOTA / INGENDO NO KWIMUKA MU RWANDA',
+    'No more doing it the hard way.': 'Ibyari bigoye, ubu biroroshye.',
+    '1. Get a ride. 2. Move your house.': '1. Bona urugendo. 2. Imuka mu nzu nshya.',
+    'Get a ride': 'Bona urugendo',
+    'Move your house': 'Imuka mu nzu nshya',
+    'A moto or car in minutes. Moving home? MOTA HomeMove brings the right truck and loaders, with a clear price before moving day.': 'Moto cyangwa imodoka mu minota mike. Urimuka? MOTA HomeMove ikuzanira imodoka ikwiye n\'abakozi bapakira, n\'igiciro gisobanutse mbere y\'umunsi wo kwimuka.',
+    'Want to drive and earn?': 'Urashaka gutwara ukinjiza amafaranga?',
+    'Moto & car': 'Moto n\'imodoka',
+    'Trucks for house moves': 'Amakamyo yo kwimuka',
+    'Free sign-up': 'Kwiyandikisha ni ubuntu',
+    'A box truck for house moves': 'Ikamyo ifunze yo kwimura ibintu by\'inzu',
+    'What do you need today?': 'Ukeneye iki uyu munsi?',
+    'Move': 'Kwimuka',
+    'House moving': 'Kwimura inzu',
+    'Moving house? Get the right truck and loaders, with a clear price before moving day.': 'Urimuka? Bona ikamyo ikwiye n\'abakozi bapakira, n\'igiciro gisobanutse mbere y\'umunsi wo kwimuka.',
+    'See trucks and prices': 'Reba amakamyo n\'ibiciro',
+    'HomeMove': 'HomeMove',
+    'NEW · MOTA HOMEMOVE': 'GISHYA · MOTA HOMEMOVE',
+    'Moving house?': 'Urimuka?',
+    'We bring the right truck.': 'Tukuzanira imodoka ikwiye.',
+    'Trucks of every size, strong loaders and a clear price before moving day. Not sure which truck you need? We visit your home for free.': 'Imodoka z\'ingano zose, abakozi b\'abanyembaraga n\'igiciro gisobanutse mbere y\'umunsi wo kwimuka. Ntuzi ikamyo ukeneye? Tuza kureba iwawe ku buntu.',
+    'Book a house move': 'Saba kwimuka',
+    'Call 0791 364 641': 'Hamagara 0791 364 641',
+    'Tell us where you\'re moving from and to, and what you have': 'Tubwire aho uva n\'aho ujya, n\'ibintu ufite',
+    'Choose a truck, or ask us to visit and check for free': 'Hitamo imodoka, cyangwa udusabe kuza kureba ku buntu',
+    'We call you with the final price, then the truck comes on your day': 'Tuguhamagara tukubwira igiciro cya nyuma, imodoka ikaza ku munsi wawe',
+    'Pickup truck': 'Imodoka ya pickup',
+    'Small truck': 'Ikamyo nto',
+    'Medium truck': 'Ikamyo iringaniye',
+    'Large truck': 'Ikamyo nini',
+    'A room or a few items': 'Icyumba kimwe cyangwa ibintu bike',
+    'Studio or 1-bedroom home': 'Studio cyangwa inzu y\'icyumba 1',
+    '2–3 bedroom home': 'Inzu y\'ibyumba 2–3',
+    '4+ bedrooms or an office': 'Ibyumba 4+ cyangwa ibiro',
+    'Price guide for moves inside Kigali, truck only. Loaders, packing and longer distances are added to your estimate, and we confirm the final price before moving day. Trucks come from MOTA partner movers. Sample truck photos from Wikimedia Commons (CC BY-SA 4.0).': 'Ibiciro by\'icyitegererezo byo kwimukira muri Kigali, ikamyo gusa. Abakozi bapakira, gupfunyika n\'urugendo rurerure byongerwa ku giciro, kandi twemeza igiciro cya nyuma mbere y\'umunsi wo kwimuka. Amakamyo ni ay\'abafatanyabikorwa ba MOTA. Amafoto y\'icyitegererezo yavuye kuri Wikimedia Commons (CC BY-SA 4.0).',
 
     // Hero
     'MOTA / MOTO & CAR RIDES IN RWANDA': 'MOTA / MOTO N\'IMODOKA MU RWANDA',
@@ -450,7 +488,7 @@
   };
 
   // Text that main.js renders itself (it translates those with t()), so the page walker leaves it alone.
-  const SKIP = '#vehicle-copy, #map-title, #map-description, #demo-eyebrow, #demo-title, #demo-description, .demo-count, #join-title, #join-intro, #join-kicker, #join-fee, #join-description, #join-steps, #join-documents, #join-cta, #wallet-title, #wallet-description, #wallet-rows, #faq-count, #release-status, .toast, .lang-switch, script, style, code';
+  const SKIP = '#vehicle-copy, #vehicle-link-label, .hero-typed, #map-title, #map-description, #demo-eyebrow, #demo-title, #demo-description, .demo-count, #join-title, #join-intro, #join-kicker, #join-fee, #join-description, #join-steps, #join-documents, #join-cta, #wallet-title, #wallet-description, #wallet-rows, #faq-count, #release-status, .toast, .lang-switch, script, style, code';
   const ATTRS = ['aria-label', 'alt', 'placeholder', 'title'];
   const STORE_KEY = 'mota-lang';
   const HINT_KEY = 'mota-lang-hint-seen';

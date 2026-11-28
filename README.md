@@ -45,3 +45,7 @@ The new hero includes an illustrative car/moto selector. Rider and driver links 
 ## Help discovery
 
 The FAQ supports rider/driver categories and keyword searches across questions and answers. Shared account questions appear in both categories. With JavaScript unavailable, all questions remain visible. A count and empty state explain search results. Footer audience links select the matching signup guide. The download summary reflects configured HTTPS release URLs instead of always claiming both platforms are pending.
+
+## Hero and MOTA HomeMove (2026-11-29)
+
+The hero now says what MOTA does in two numbered actions: "1 Get a ride" and "2 Move your house", typed letter by letter by `typeHero()` in `main.js` (about 3 seconds in total). The full sentence sits in a screen-reader-only span; with reduced motion or no JavaScript the words are simply shown. While line 2 types, the hero picture switches to a truck and the chooser selects "Move". The `#homemove` section lists the four truck sizes with the app's price ranges and links to the web app's `/move/new?src=website&c=...` so leads are tagged by source. Prices mirror the backend defaults and are a guide only; truck photos are Wikimedia Commons samples (CC BY-SA 4.0), credited in the caption and image titles.

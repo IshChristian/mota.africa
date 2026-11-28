@@ -4,9 +4,9 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>MOTA — Book a Moto or Car Ride in Rwanda | Drive &amp; Earn</title>
+    <title>MOTA — Moto &amp; Car Rides and House Moving in Rwanda</title>
     <meta name="description"
-        content="Book a moto or car ride in Kigali and across Rwanda with MOTA. Free rider sign-up, live trip tracking and a driver wallet. Works in your browser or on Android.">
+        content="Get a moto or car ride in Kigali, or move house with MOTA HomeMove: the right truck, loaders and a clear price before moving day. Free sign-up. Works in your browser or on Android.">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://mota.tiangroupinv.rw/">
     <link rel="alternate" hreflang="en" href="https://mota.tiangroupinv.rw/">
@@ -20,9 +20,9 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="MOTA">
     <meta property="og:url" content="https://mota.tiangroupinv.rw/">
-    <meta property="og:title" content="MOTA — Moto &amp; car rides in Rwanda">
+    <meta property="og:title" content="MOTA — Rides &amp; house moving in Rwanda">
     <meta property="og:description"
-        content="Book a moto or car ride, follow your trip live, or sign up to drive and earn with MOTA. Rider registration is free.">
+        content="1. Get a moto or car ride. 2. Move your house with the right truck and loaders. MOTA makes both easy.">
     <meta property="og:image" content="https://mota.tiangroupinv.rw/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -30,7 +30,7 @@
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="rw_RW">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="MOTA — Moto &amp; car rides in Rwanda">
+    <meta name="twitter:title" content="MOTA — Rides &amp; house moving in Rwanda">
     <meta name="twitter:description"
         content="Book a moto or car ride, follow your trip live, or sign up to drive and earn with MOTA.">
     <meta name="twitter:image" content="https://mota.tiangroupinv.rw/assets/og-image.jpg">
@@ -77,6 +77,18 @@
           "provider": { "@id": "https://mota.tiangroupinv.rw/#organization" },
           "areaServed": [{ "@type": "City", "name": "Kigali" }, { "@type": "Country", "name": "Rwanda" }],
           "availableChannel": { "@type": "ServiceChannel", "serviceUrl": "https://motaapp.tiangroupinv.rw" }
+        },
+        {
+          "@type": "MovingCompany",
+          "@id": "https://mota.tiangroupinv.rw/#homemove",
+          "name": "MOTA HomeMove",
+          "description": "House and office moving in Kigali with partner trucks and loaders. Free home visit and a clear price before moving day.",
+          "url": "https://mota.tiangroupinv.rw/#homemove",
+          "telephone": "+250791364641",
+          "image": "https://mota.tiangroupinv.rw/assets/homemove/large.jpg",
+          "priceRange": "25,000–300,000 RWF",
+          "areaServed": [{ "@type": "City", "name": "Kigali" }, { "@type": "Country", "name": "Rwanda" }],
+          "parentOrganization": { "@id": "https://mota.tiangroupinv.rw/#organization" }
         },
         {
           "@type": "WebApplication",
@@ -131,7 +143,7 @@
                     type="button" class="lang-hint-close" aria-label="Close">×</button></p>
         </div><button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav"
             aria-label="Open navigation">☰</button>
-        <nav id="primary-nav"><a href="#journey">Ride</a><a href="#drivers" data-account-link="driver">Drive</a><a
+        <nav id="primary-nav"><a href="#journey">Ride</a><a href="#homemove">HomeMove</a><a href="#drivers" data-account-link="driver">Drive</a><a
             href="#services">Explore MOTA</a>
             <div class="nav-dropdown"><button aria-expanded="false" aria-controls="about-menu">About us
                 <span>⌄</span></button>
@@ -145,32 +157,76 @@
     </header>
     <main id="main">
         <section class="hero hero-editorial" id="top" aria-labelledby="hero-title">
-            <div class="hero-copy"><span class="hero-eyebrow">MOTA / MOTO &amp; CAR RIDES IN RWANDA</span>
-                <h1 id="hero-title">Your city.<br>Your ride.<br><em>Your next move.</em></h1>
-                <p>From a moto across Kigali to a car for your day. Book a ride with MOTA, or sign up to drive and earn.</p>
-                <div class="hero-actions"><a class="button red" href="https://motaapp.tiangroupinv.rw/register?selectedRole=passenger"
-                        data-webapp="/register?selectedRole=passenger">Book a ride <span></span></a><a
-                        class="button hero-secondary" href="https://motaapp.tiangroupinv.rw/register?selectedRole=driver"
-                        data-webapp="/register?selectedRole=driver">Become a driver <span></span></a></div>
-                <p class="hero-webnote">Works in your browser — no download needed. <a href="#download">Prefer the Android app?</a></p>
-                <div class="hero-facts"><span>Car &amp; moto</span><span>Free rider registration</span></div>
+            <div class="hero-copy"><span class="hero-eyebrow">MOTA / RIDES &amp; HOUSE MOVING IN RWANDA</span>
+                <h1 id="hero-title" class="hero-type-title">
+                    <span class="hero-lead">No more doing it the hard way.</span>
+                    <span class="sr-only">1. Get a ride. 2. Move your house.</span>
+                    <span class="hero-line" data-step="ride" aria-hidden="true"><b class="hero-num">1</b><span class="hero-typed" data-type="Get a ride">Get a ride</span></span>
+                    <span class="hero-line" data-step="move" aria-hidden="true"><b class="hero-num">2</b><span class="hero-typed" data-type="Move your house">Move your house</span></span>
+                </h1>
+                <p>A moto or car in minutes. Moving home? MOTA HomeMove brings the right truck and loaders, with a clear price before moving day.</p>
+                <div class="hero-actions"><a class="button red hero-btn" href="https://motaapp.tiangroupinv.rw/register?selectedRole=passenger"
+                        data-webapp="/register?selectedRole=passenger"><b class="hero-btn-num" aria-hidden="true">1</b>Get a ride <span></span></a><a
+                        class="button hero-secondary hero-btn" href="#homemove"><b class="hero-btn-num" aria-hidden="true">2</b>Move your house <span></span></a></div>
+                <p class="hero-webnote">Works in your browser — no download needed. <a href="#drivers" data-account-link="driver">Want to drive and earn?</a></p>
+                <div class="hero-facts"><span>Moto &amp; car</span><span>Trucks for house moves</span><span>Free sign-up</span></div>
             </div>
-            <div class="hero-visual"><img src="assets/s3.png"
+            <div class="hero-visual" data-hero-visual="ride"><img class="hero-img hero-img-ride" src="assets/s3.png"
                     alt="Illustration of motorcycle taxis on a Kigali boulevard" fetchpriority="high" width="1672"
-                    height="941"><span class="hero-image-note">MOTA concept imagery</span>
+                    height="941"><img class="hero-img hero-img-move" src="assets/homemove/large.jpg"
+                    alt="A box truck for house moves" width="800" height="500"><span class="hero-image-note">MOTA concept imagery</span>
                 <div class="ride-choice">
                     <div class="ride-choice-heading"><span>FIND YOUR WAY</span><span aria-hidden="true"></span></div>
-                    <h2>What fits your journey?</h2>
-                    <div class="vehicle-options" role="group" aria-label="Explore ride categories"><button
+                    <h2>What do you need today?</h2>
+                    <div class="vehicle-options vehicle-options-3" role="group" aria-label="Explore ride categories"><button
                             class="active" data-vehicle="moto" aria-pressed="true" aria-controls="vehicle-copy"><span
                                 aria-hidden="true"><i class="fa-solid fa-motorcycle"></i></span><b>Moto</b><small>Two wheels</small></button><button
                             data-vehicle="car" aria-pressed="false" aria-controls="vehicle-copy"><span
-                                aria-hidden="true"><i class="fa-solid fa-car-rear"></i></span><b>Car</b><small>Four wheels</small></button></div>
+                                aria-hidden="true"><i class="fa-solid fa-car-rear"></i></span><b>Car</b><small>Four wheels</small></button><button
+                            data-vehicle="move" aria-pressed="false" aria-controls="vehicle-copy"><span
+                                aria-hidden="true"><i class="fa-solid fa-truck"></i></span><b>Move</b><small>House moving</small></button></div>
                     <p id="vehicle-copy" aria-live="polite">Explore a motorcycle ride for your everyday journey.</p><a
-                        href="#journey" class="ride-choice-link">See how it works <span>→</span></a><small
+                        href="#journey" class="ride-choice-link" id="vehicle-link"><span id="vehicle-link-label">See how it works</span> <span>→</span></a><small
                         class="ride-choice-note">A guide to MOTA. Availability is shown in the app.</small>
                 </div>
             </div>
+        </section>
+        <section class="homemove section" id="homemove" aria-labelledby="homemove-title">
+            <div class="homemove-head">
+                <div><span class="section-label">NEW · MOTA HOMEMOVE</span>
+                    <h2 id="homemove-title">Moving house?<br><em>We bring the right truck.</em></h2>
+                </div>
+                <div class="homemove-intro">
+                    <p>Trucks of every size, strong loaders and a clear price before moving day. Not sure which truck you need? We visit your home for free.</p>
+                    <div class="homemove-actions"><a class="button red" href="https://motaapp.tiangroupinv.rw/move/new?src=website&amp;c=homemove_section"
+                            data-webapp="/move/new?src=website&amp;c=homemove_section">Book a house move <span></span></a><a
+                            class="button homemove-call" href="tel:+250791364641">Call 0791 364 641</a></div>
+                </div>
+            </div>
+            <ol class="homemove-steps">
+                <li><b>1</b><span>Tell us where you're moving from and to, and what you have</span></li>
+                <li><b>2</b><span>Choose a truck, or ask us to visit and check for free</span></li>
+                <li><b>3</b><span>We call you with the final price, then the truck comes on your day</span></li>
+            </ol>
+            <div class="truck-grid">
+                    <a class="truck-card" href="https://motaapp.tiangroupinv.rw/move/new?src=website&amp;c=truck_pickup" data-webapp="/move/new?src=website&amp;c=truck_pickup">
+                        <img src="assets/homemove/pickup.jpg" width="800" height="500" loading="lazy" alt="Pickup truck" title="Photo: Chanokchon, CC BY-SA 4.0, Wikimedia Commons">
+                        <span class="truck-body"><b>Pickup truck</b><small>A room or a few items</small><strong>25k – 45k RWF</strong></span>
+                    </a>
+                    <a class="truck-card" href="https://motaapp.tiangroupinv.rw/move/new?src=website&amp;c=truck_small" data-webapp="/move/new?src=website&amp;c=truck_small">
+                        <img src="assets/homemove/small.jpg" width="800" height="500" loading="lazy" alt="Small truck" title="Photo: Gafirita jean d'amour Uwimana, CC BY-SA 4.0, Wikimedia Commons">
+                        <span class="truck-body"><b>Small truck</b><small>Studio or 1-bedroom home</small><strong>50k – 90k RWF</strong></span>
+                    </a>
+                    <a class="truck-card" href="https://motaapp.tiangroupinv.rw/move/new?src=website&amp;c=truck_medium" data-webapp="/move/new?src=website&amp;c=truck_medium">
+                        <img src="assets/homemove/medium.jpg" width="800" height="500" loading="lazy" alt="Medium truck" title="Photo: Mrbobax, CC BY-SA 4.0, Wikimedia Commons">
+                        <span class="truck-body"><b>Medium truck</b><small>2–3 bedroom home</small><strong>100k – 170k RWF</strong></span>
+                    </a>
+                    <a class="truck-card" href="https://motaapp.tiangroupinv.rw/move/new?src=website&amp;c=truck_large" data-webapp="/move/new?src=website&amp;c=truck_large">
+                        <img src="assets/homemove/large.jpg" width="800" height="500" loading="lazy" alt="Large truck" title="Photo: Captainmorlypogi1959, CC BY-SA 4.0, Wikimedia Commons">
+                        <span class="truck-body"><b>Large truck</b><small>4+ bedrooms or an office</small><strong>180k – 300k RWF</strong></span>
+                    </a>
+            </div>
+            <p class="caption">Price guide for moves inside Kigali, truck only. Loaders, packing and longer distances are added to your estimate, and we confirm the final price before moving day. Trucks come from MOTA partner movers. Sample truck photos from Wikimedia Commons (CC BY-SA 4.0).</p>
         </section>
         <section class="service-section section" id="services" aria-labelledby="services-title">
             <div class="service-heading">
