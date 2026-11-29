@@ -1,0 +1,23 @@
+{
+  "name": "mota-marketing",
+  "private": true,
+  "description": "MOTA short-form video kit: beat-synced reels with music, sound effects, transitions and kinetic text.",
+  "scripts": {
+    "audio": "python3 audio/make_audio.py",
+    "render": "node render.mjs",
+    "studio": "remotion studio src/index.ts"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "@remotion/transitions": "4.0.547",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3",
+    "@types/react": "18.3.12"
+  }
+}

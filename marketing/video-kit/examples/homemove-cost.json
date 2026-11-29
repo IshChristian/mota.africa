@@ -1,0 +1,50 @@
+{
+  "music": "beat-amapiano.wav",
+  "bpm": 112,
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "Kigali, listen",
+      "text": "Moving house? Know the *price* first",
+      "emoji": "🚚",
+      "beats": 5
+    },
+    {
+      "type": "photo",
+      "image": "homemove/medium.jpg",
+      "title": "Pick the right truck",
+      "subtitle": "Pickup · Small · Medium · Large",
+      "sticker": "Free home visit",
+      "credit": "photo: Wikimedia Commons",
+      "beats": 5,
+      "transition": "push"
+    },
+    {
+      "type": "price",
+      "label": "2–3 bedroom home",
+      "from": 100000,
+      "to": 170000,
+      "unit": "RWF",
+      "note": "Guide price inside Kigali, truck only",
+      "beats": 5,
+      "transition": "slide-up"
+    },
+    {
+      "type": "list",
+      "number": 3,
+      "icon": "✅",
+      "text": "Final price confirmed before moving day",
+      "beats": 4,
+      "transition": "cube"
+    },
+    {
+      "type": "cta",
+      "title": "Move your house the easy way",
+      "button": "Book a move",
+      "url": "motaapp.tiangroupinv.rw",
+      "phone": "0791 364 641",
+      "beats": 6,
+      "transition": "iris"
+    }
+  ]
+}
