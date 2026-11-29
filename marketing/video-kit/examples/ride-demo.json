@@ -1,0 +1,41 @@
+{
+  "music": "beat-pop.wav",
+  "bpm": 120,
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "POV",
+      "text": "Late again? Get a *moto* in minutes",
+      "emoji": "🏍️",
+      "beats": 5
+    },
+    {
+      "type": "phone",
+      "image": "app/choose-ride.webp",
+      "caption": "Pick moto or car",
+      "tap": {
+        "x": 0.5,
+        "y": 0.62
+      },
+      "badge": "Price before you go",
+      "beats": 5,
+      "transition": "push"
+    },
+    {
+      "type": "phone",
+      "image": "app/trip-live.webp",
+      "caption": "Follow your ride live",
+      "badge": "Driver on the way",
+      "beats": 5,
+      "transition": "slide-left"
+    },
+    {
+      "type": "cta",
+      "title": "Your ride, the easy way",
+      "button": "Open MOTA",
+      "url": "motaapp.tiangroupinv.rw",
+      "beats": 6,
+      "transition": "iris"
+    }
+  ]
+}
