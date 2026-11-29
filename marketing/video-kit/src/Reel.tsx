@@ -9,7 +9,7 @@ import { iris } from "@remotion/transitions/iris";
 import { clockWipe } from "@remotion/transitions/clock-wipe";
 import { pushCut } from "@remotion/transitions/push-cut";
 import type { ReelProps, Scene, Transition } from "./types";
-import { RED, TRANSITION_FRAMES, beatPulse } from "./theme";
+import { RED, TRANSITION_FRAMES } from "./theme";
 import { Hook } from "./scenes/Hook";
 import { Phone } from "./scenes/Phone";
 import { Photo } from "./scenes/Photo";
@@ -59,11 +59,9 @@ const SceneView: React.FC<{ scene: Scene; bpm: number; wordGap: number }> = ({ s
   }
 };
 
-/** Whole video gets a gentle zoom thump on every beat, like editors do in CapCut. */
-const BeatCamera: React.FC<{ bpm: number; children: React.ReactNode }> = ({ bpm, children }) => {
-  const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  return <AbsoluteFill style={{ transform: `scale(${beatPulse(frame, fps, bpm, 0.018)})` }}>{children}</AbsoluteFill>;
+/** Beat zoom in/out removed: the whole video no longer pulses on every beat. */
+const BeatCamera: React.FC<{ bpm: number; children: React.ReactNode }> = ({ children }) => {
+  return <AbsoluteFill>{children}</AbsoluteFill>;
 };
 
 const BrandBar: React.FC = () => {
