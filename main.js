@@ -57,36 +57,7 @@ const selectVehicle = vehicle => {
   if (heroVisual) heroVisual.dataset.heroVisual = vehicle === 'move' ? 'move' : 'ride';
   if (vehicleLink) { const [href, label] = vehicleLinks[vehicle]; vehicleLink.href = href; if (vehicleLinkLabel) vehicleLinkLabel.textContent = T(label); }
 };
-let heroTyping = null;
-document.querySelectorAll('[data-vehicle]').forEach(button => button.addEventListener('click', () => { heroTyping?.finish(); selectVehicle(button.dataset.vehicle); }));
-
-// Hero headline: "1. Get a ride", then "2. Move your house", typed one letter at a time.
-// The full sentence is in a screen-reader-only span; without JavaScript or with reduced motion the text is simply shown.
-const typeHero = () => {
-  const lines = [...document.querySelectorAll('.hero-line')];
-  const title = document.querySelector('.hero-type-title');
-  if (!lines.length) return null;
-  let timer = null; let finished = false;
-  const fill = () => lines.forEach(line => { const el = line.querySelector('.hero-typed'); el.textContent = T(el.dataset.type); line.classList.add('on'); el.classList.remove('typing'); });
-  const finish = () => { if (finished) return; finished = true; clearTimeout(timer); fill(); lines.at(-1).querySelector('.hero-typed').classList.add('done'); };
-  if (reducedMotion.matches) { title?.classList.add('no-type'); fill(); finished = true; return { finish, refresh: fill }; }
-  lines.forEach(line => { line.querySelector('.hero-typed').textContent = ''; });
-  const typeLine = index => {
-    const line = lines[index]; if (!line) { finish(); return; }
-    const el = line.querySelector('.hero-typed'); const text = T(el.dataset.type); let n = 0;
-    line.classList.add('on'); el.classList.add('typing');
-    if (line.dataset.step === 'move' && currentVehicle !== 'move') selectVehicle('move');
-    const step = () => {
-      if (finished) return;
-      el.textContent = text.slice(0, ++n);
-      if (n < text.length) timer = setTimeout(step, 55 + Math.random() * 40);
-      else { el.classList.remove('typing'); timer = setTimeout(() => typeLine(index + 1), 550); }
-    };
-    timer = setTimeout(step, 250);
-  };
-  timer = setTimeout(() => typeLine(0), 350);
-  return { finish, refresh: fill };
-};
+document.querySelectorAll('[data-vehicle]').forEach(button => button.addEventListener('click', () => selectVehicle(button.dataset.vehicle)));
 
 let currentMap = 'rider';
 const renderMap = view => { currentMap = view; const driver = view === 'driver';
@@ -123,7 +94,6 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
   document.querySelectorAll('.section > h2, .product-panel, .journey-layout, .money-layout, .support-grid, .tech-panel, .community-grid, .impact-grid, .service-grid, .trust-layout').forEach(element => { element.classList.add('reveal-ready'); observer.observe(element); });
   reducedMotion.addEventListener('change', event => { if (event.matches) { observer.disconnect(); document.querySelectorAll('.reveal-ready').forEach(element => element.classList.add('visible')); } });
 }
-heroTyping = typeHero();
 const navShell = document.querySelector('.nav-shell');
 window.addEventListener('scroll', () => navShell?.classList.toggle('scrolled', window.scrollY > 30), { passive: true });
 const animateSwap = element => { if (!element) return; element.classList.remove('swap-enter'); void element.offsetWidth; element.classList.add('swap-enter'); };
@@ -215,7 +185,6 @@ renderReleaseStatus();
 window.MOTA_I18N?.onChange(() => {
   renderAccountGuide(currentRole);
   selectVehicle(currentVehicle);
-  heroTyping?.finish(); heroTyping?.refresh();
   renderMap(currentMap);
   renderStage(currentStep);
   renderWallet(currentWallet);

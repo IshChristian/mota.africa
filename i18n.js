@@ -44,8 +44,8 @@
 
     // Hero (rides + house moving) and MOTA HomeMove section
     'MOTA / RIDES & HOUSE MOVING IN RWANDA': 'MOTA / INGENDO NO KWIMUKA MU RWANDA',
-    'No more doing it the hard way.': 'Ibyari bigoye, ubu biroroshye.',
-    '1. Get a ride. 2. Move your house.': '1. Bona urugendo. 2. Imuka mu nzu nshya.',
+    'Rides and house moves.': 'Ingendo no kwimuka.',
+    'Made easy.': 'Byoroshye.',
     'Get a ride': 'Bona urugendo',
     'Move your house': 'Imuka mu nzu nshya',
     'A moto or car in minutes. Moving home? MOTA HomeMove brings the right truck and loaders, with a clear price before moving day.': 'Moto cyangwa imodoka mu minota mike. Urimuka? MOTA HomeMove ikuzanira imodoka ikwiye n\'abakozi bapakira, n\'igiciro gisobanutse mbere y\'umunsi wo kwimuka.',
@@ -488,7 +488,7 @@
   };
 
   // Text that main.js renders itself (it translates those with t()), so the page walker leaves it alone.
-  const SKIP = '#vehicle-copy, #vehicle-link-label, .hero-typed, #map-title, #map-description, #demo-eyebrow, #demo-title, #demo-description, .demo-count, #join-title, #join-intro, #join-kicker, #join-fee, #join-description, #join-steps, #join-documents, #join-cta, #wallet-title, #wallet-description, #wallet-rows, #faq-count, #release-status, .toast, .lang-switch, script, style, code';
+  const SKIP = '#vehicle-copy, #vehicle-link-label, #map-title, #map-description, #demo-eyebrow, #demo-title, #demo-description, .demo-count, #join-title, #join-intro, #join-kicker, #join-fee, #join-description, #join-steps, #join-documents, #join-cta, #wallet-title, #wallet-description, #wallet-rows, #faq-count, #release-status, .toast, .lang-switch, script, style, code';
   const ATTRS = ['aria-label', 'alt', 'placeholder', 'title'];
   const STORE_KEY = 'mota-lang';
   const HINT_KEY = 'mota-lang-hint-seen';
