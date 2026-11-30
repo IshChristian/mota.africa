@@ -43,7 +43,8 @@
     'Open the web app': 'Fungura porogaramu yo kuri mushakisha',
 
     // Hero (rides + house moving) and MOTA HomeMove section
-    'Rides & moving in Rwanda': 'Ingendo no kwimuka mu Rwanda',
+    'Made fast.': 'Byihuse.',
+    'Made simple.': 'Nta mananiza.',
     'Rides and': 'Ingendo',
     'house moves.': 'no kwimuka.',
     'Made easy.': 'Byoroshye.',
@@ -489,7 +490,7 @@
   };
 
   // Text that main.js renders itself (it translates those with t()), so the page walker leaves it alone.
-  const SKIP = '#vehicle-copy, #vehicle-link-label, #map-title, #map-description, #demo-eyebrow, #demo-title, #demo-description, .demo-count, #join-title, #join-intro, #join-kicker, #join-fee, #join-description, #join-steps, #join-documents, #join-cta, #wallet-title, #wallet-description, #wallet-rows, #faq-count, #release-status, .toast, .lang-switch, script, style, code';
+  const SKIP = '#vehicle-copy, .hero-word, #vehicle-link-label, #map-title, #map-description, #demo-eyebrow, #demo-title, #demo-description, .demo-count, #join-title, #join-intro, #join-kicker, #join-fee, #join-description, #join-steps, #join-documents, #join-cta, #wallet-title, #wallet-description, #wallet-rows, #faq-count, #release-status, .toast, .lang-switch, script, style, code';
   const ATTRS = ['aria-label', 'alt', 'placeholder', 'title'];
   const STORE_KEY = 'mota-lang';
   const HINT_KEY = 'mota-lang-hint-seen';

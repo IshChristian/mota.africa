@@ -94,6 +94,26 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
   document.querySelectorAll('.section > h2, .product-panel, .journey-layout, .money-layout, .support-grid, .tech-panel, .community-grid, .impact-grid, .service-grid, .trust-layout').forEach(element => { element.classList.add('reveal-ready'); observer.observe(element); });
   reducedMotion.addEventListener('change', event => { if (event.matches) { observer.disconnect(); document.querySelectorAll('.reveal-ready').forEach(element => element.classList.add('visible')); } });
 }
+// Hero headline: the red line swaps between a few words with a slide-up transition.
+// With reduced motion it stays on the first word.
+const heroWords = ['Made easy.', 'Made fast.', 'Made simple.'];
+const heroWord = document.querySelector('.hero-word');
+let heroWordIndex = 0;
+const showHeroWord = () => { if (heroWord) heroWord.textContent = T(heroWords[heroWordIndex]); };
+showHeroWord();
+if (heroWord && !reducedMotion.matches) {
+  setInterval(() => {
+    heroWord.classList.add('out');
+    setTimeout(() => {
+      heroWordIndex = (heroWordIndex + 1) % heroWords.length;
+      showHeroWord();
+      heroWord.classList.remove('out');
+      heroWord.classList.add('in');
+      void heroWord.offsetWidth;
+      heroWord.classList.remove('in');
+    }, 350);
+  }, 2600);
+}
 const navShell = document.querySelector('.nav-shell');
 window.addEventListener('scroll', () => navShell?.classList.toggle('scrolled', window.scrollY > 30), { passive: true });
 const animateSwap = element => { if (!element) return; element.classList.remove('swap-enter'); void element.offsetWidth; element.classList.add('swap-enter'); };
@@ -185,6 +205,7 @@ renderReleaseStatus();
 window.MOTA_I18N?.onChange(() => {
   renderAccountGuide(currentRole);
   selectVehicle(currentVehicle);
+  showHeroWord();
   renderMap(currentMap);
   renderStage(currentStep);
   renderWallet(currentWallet);
