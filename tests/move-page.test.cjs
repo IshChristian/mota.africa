@@ -124,4 +124,19 @@ const fields = { name: 'Aline', phone: '0788 123 456', email: '', from: 'Kicukir
     assert.match(read('config.js'), /MOTA_CALENDLY = "https:\/\/calendly\.com\/tiangroupinnovation\/30min"/);
     console.log('Language switch and script order checks pass.');
   }
+  // The home page sends HomeMove visitors to the quick request page, and no text calls the visit free
+  {
+    const home = read('index.html');
+    for (const key of ['pickup', 'small', 'medium', 'large']) assert.match(home, new RegExp(`class="truck-card" href="move/\\?size=${key}&amp;src=website&amp;c=truck_${key}"`));
+    assert.match(home, /class="button red" href="move\/\?src=website&amp;c=homemove_section">Book a house move/);
+    assert.match(home, /href="https:\/\/calendly\.com\/tiangroupinnovation\/30min"[^>]*>Book 30 min online</);
+    assert.match(home, /data-webapp="\/move\/new\?src=website&amp;c=homemove_section">Book in the app</);
+    const freeVisit = /(free[^.'"<]{0,40}visit|visit[^.'"<]{0,40}free|kureba ku buntu|ku buntu[^.'"<]{0,20}kureba)/i;
+    for (const file of ['index.html', 'i18n.js', 'marketing/video-kit/examples/homemove-cost.json']) {
+      if (!fs.existsSync(path.join(ROOT, file))) continue;
+      const hits = read(file).split('\n').filter(line => freeVisit.test(line));
+      assert.deepEqual(hits, [], `${file} still calls the visit free`);
+    }
+    console.log('Home page HomeMove links and visit wording checks pass.');
+  }
 })().catch(e => { console.error(e); process.exit(1); });

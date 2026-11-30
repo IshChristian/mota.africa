@@ -1056,6 +1056,12 @@
   color: #666 !important;
   margin: 12px 0 0 !important;
 }
+.homemove-contact-note a {
+  font-weight: 700;
+  color: #b3121f;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .contact-icon-whatsapp {
   background: #25d366;
   color: #fff;
