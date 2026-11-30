@@ -4,7 +4,7 @@
 
 **Goal:** Anyone can request a house move from a short public web page without an account. The request lands in admin Moves, the home visit is shown as 10,000 RWF paid on site, and a 30-minute online meeting can be booked on Calendly.
 
-**Architecture:** The backend gets a public `POST /api/moves/quick` that saves a guest MoveRequest (no userId, text-only addresses). The static landing site gets a `move/index.html` page that posts to it. Admin shows guest tags. The app and site replace the "free visit" wording.
+**Architecture:** The backend gets a public `POST /api/moves/quick` that saves a guest MoveRequest (no userId, text-only addresses). The static landing site gets a `move/index.html` page that posts to it. Admin shows guest tags. The site replaces the "free visit" wording. The mobile app is not changed.
 
 **Tech Stack:** Node/Express/Mongoose with node:test + supertest (backend); static HTML/CSS/vanilla JS with i18n.js (landing); React + TS + Vite (admin); Expo React Native i18n files (app).
 
@@ -14,7 +14,6 @@
 - Backend: `~/mota-be-quick` from `mota-be-v1-0-0-1` origin/main
 - Landing: `~/mota-quick-move` (already on `claude/quick-move-20261130`)
 - Admin: `~/mota-admin-quick` from `mota-admin-web-app` origin/main
-- App: `~/mota-app-quick` from `Mota-Digital` origin/master
 
 ## Global Constraints
 
@@ -121,6 +120,9 @@ Page content follows the spec sketch. It reuses `../styles.css`, `../redesign.cs
   - `submit`: a mocked fetch resolving 201 `{data:{ref:"HM-ABC123",check:"online_meeting"}}` shows the text "Request HM-ABC123 received" and a link with `href` starting with the Calendly URL. For `check:"none"`, no Calendly link is shown.
   - `submit` double click: two calls to `submit` while the first is pending call fetch once.
   - `submit` network error: the message contains "send it on WhatsApp" and a wa.me link.
+  - `every visible string on move/index.html has a Kinyarwanda translation`: load i18n.js in the simulated DOM, collect the trimmed text nodes and the placeholder/aria-label/alt/title attributes of the page, skipping `script, style, code` and pure numbers or phones. Assert that each one is a key in the RW dictionary (expose it for tests the way the landing test already reads i18n).
+  - `JS-rendered text is translated`: with language set to `rw`, the success message, error message and button labels made by move.js come out in Kinyarwanda (move.js wraps every string it renders in `T()`, the same helper main.js uses).
+  - `language switch and ?lang=rw work on the page`: the page includes the same EN/RW switch as the landing header, and the choice is remembered (same `mota-lang` storage key), so a visitor who picked Kinyarwanda on the home page sees the move page in Kinyarwanda.
 - [ ] **Step 2: Run** `node tests/move-page.test.cjs`. Expected: FAIL.
 - [ ] **Step 3: Implement** the page, JS and CSS. Add the RW strings to i18n.js for every visible string. Add `move/` to sitemap.
 - [ ] **Step 4: Run** `node tests/move-page.test.cjs && node tests/landing-interactions.test.cjs`. Expected: PASS. Screenshot at 1440 and 390 width with headless Chrome and check the layout.
@@ -160,24 +162,6 @@ This task is based on PR #11's branch, because PR #11 changed the same HomeMove 
 - [ ] **Step 3: Verify** `npm run build` (tsc + vite) passes. Run `npm run lint` if it exists.
 - [ ] **Step 4: Commit** and push. Open the admin PR.
 
-### Task 6: App visit wording
-
-**Files:**
-- Modify: `i18n/en.ts`, `i18n/rw.ts`, `i18n/sw.ts`, `i18n/fr.ts`, and the comment in `app/move/new.tsx`
-
-- [ ] **Step 1:** Set `how_2` and `visit_title` in each language:
-  - en: "Choose a truck, or ask for a home visit" / "Not sure? Book a home visit"
-  - rw: "Hitamo imodoka, cyangwa udusabe kuza kureba iwawe" / "Ntubizi neza? Saba ko tuza kureba"
-  - sw: "Chagua lori, au omba tuje kuangalia" / "Huna uhakika? Omba tuje kuangalia"
-  - fr: "Choisissez un camion, ou demandez une visite" / "Pas sûr ? Demandez une visite"
-- [ ] **Step 2:** Append the fee to `visit_body` in each language:
-  - en: " The visit costs 10,000 RWF, paid to our supervisor after the check-up."
-  - rw: " Gusura ni 10,000 RWF, wishyura umugenzuzi wacu nyuma yo kureba."
-  - sw: " Ziara ni RWF 10,000, unalipa msimamizi wetu baada ya ukaguzi."
-  - fr: " La visite coûte 10 000 RWF, à payer à notre superviseur après le contrôle."
-- [ ] **Step 3: Verify** `grep -n -i "free\|ku buntu\|bure\|gratuit" i18n/*.ts | grep -i "visit\|kureba\|kuangalia"` prints nothing. Run `npx tsc --noEmit`.
-- [ ] **Step 4: Commit** and push. Open the app PR (base master).
-
 ### Merge order
 
-Backend (Tasks 1, 2, 5-backend) → admin → landing → app. The landing page must not go live before the backend endpoint exists on Render.
+Backend (Tasks 1, 2, 5-backend) → admin → landing. The mobile app is out of scope (owner, 2026-11-30): its wording stays as it is for now. The landing page must not go live before the backend endpoint exists on Render.
