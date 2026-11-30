@@ -129,8 +129,10 @@ const fields = { name: 'Aline', phone: '0788 123 456', email: '', from: 'Kicukir
     const home = read('index.html');
     for (const key of ['pickup', 'small', 'medium', 'large']) assert.match(home, new RegExp(`class="truck-card" href="move/\\?size=${key}&amp;src=website&amp;c=truck_${key}"`));
     assert.match(home, /class="button red" href="move\/\?src=website&amp;c=homemove_section">Book a house move/);
-    assert.match(home, /href="https:\/\/calendly\.com\/tiangroupinnovation\/30min"[^>]*>Book 30 min online</);
-    assert.match(home, /data-webapp="\/move\/new\?src=website&amp;c=homemove_section">Book in the app</);
+    // The HomeMove section keeps a single action: Book a house move (calls and WhatsApp live in Contact us).
+    const section = home.slice(home.indexOf('id="homemove"'), home.indexOf('class="homemove-steps"'));
+    assert.equal((section.match(/<a /g) || []).length, 1, 'HomeMove intro should only have the Book a house move link');
+    assert.doesNotMatch(section, /tel:|wa\.me|calendly|homemove-contact-note/);
     const freeVisit = /(free[^.'"<]{0,40}visit|visit[^.'"<]{0,40}free|kureba ku buntu|ku buntu[^.'"<]{0,20}kureba)/i;
     for (const file of ['index.html', 'i18n.js', 'marketing/video-kit/examples/homemove-cost.json']) {
       if (!fs.existsSync(path.join(ROOT, file))) continue;

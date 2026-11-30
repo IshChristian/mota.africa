@@ -1037,31 +1037,6 @@
   flex-wrap: wrap;
   gap: 12px;
 }
-.homemove-call {
-  background: #fff;
-  color: var(--mota-dark);
-  border: 1px solid #ddd;
-}
-.homemove-call i,
-.homemove-whatsapp i {
-  margin-right: 8px;
-  font-size: 1.15em;
-}
-.homemove-whatsapp {
-  background: #25d366;
-  color: #0b2e17;
-}
-.homemove-contact-note {
-  font-size: 14px !important;
-  color: #666 !important;
-  margin: 12px 0 0 !important;
-}
-.homemove-contact-note a {
-  font-weight: 700;
-  color: #b3121f;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
 .contact-icon-whatsapp {
   background: #25d366;
   color: #fff;
