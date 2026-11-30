@@ -14,4 +14,8 @@
     <xhtml:link rel="alternate" hreflang="rw" href="https://mota.tiangroupinv.rw/?lang=rw"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mota.tiangroupinv.rw/"/>
   </url>
+  <url>
+    <loc>https://mota.tiangroupinv.rw/move/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
 </urlset>

@@ -42,6 +42,56 @@
     'One app for riders and drivers. Open it in your browser, or install it on your phone.': 'Porogaramu imwe y\'abagenzi n\'abashoferi. Yifungurire muri mushakisha, cyangwa uyishyire kuri telefoni yawe.',
     'Open the web app': 'Fungura porogaramu yo kuri mushakisha',
 
+    // HomeMove quick request page (move/index.html) and the text move/move.js renders
+    'MOTA HomeMove: request a house move': 'MOTA HomeMove: saba kwimuka',
+    'Skip to the form': 'Jya ku ifishi',
+    'Back to MOTA': 'Subira kuri MOTA',
+    'Get a price.': 'Menya igiciro.',
+    'No account needed. Tell us where you\'re moving and we call you back with the price.': 'Nta konti ukeneye. Tubwire aho wimukira, tuguhamagare tukubwira igiciro.',
+    'We call you to confirm the price before moving day.': 'Tuguhamagara tukemeza igiciro mbere y\'umunsi wo kwimuka.',
+    'Not sure which truck? We can visit your home: 10,000 RWF, paid to our supervisor after the check-up.': 'Ntuzi imodoka ukeneye? Dushobora kuza kureba iwawe: 10,000 RWF, wishyura umugenzuzi wacu nyuma yo kureba.',
+    'Or meet us online: a 30 min video call to ask questions and show us your home.': 'Cyangwa duhure kuri interineti: ikiganiro cya videwo cy\'iminota 30 cyo kubaza ibibazo no kutwereka inzu yawe.',
+    'A covered truck for house moves': 'Ikamyo itwikiriye yo kwimura ibintu by\'inzu',
+    'Sample truck photo from Wikimedia Commons (CC BY-SA 4.0).': 'Ifoto y\'icyitegererezo yavuye kuri Wikimedia Commons (CC BY-SA 4.0).',
+    'Moving request': 'Gusaba kwimuka',
+    'Your name': 'Izina ryawe',
+    'Phone number': 'Nimero ya telefoni',
+    'Email (optional)': 'Imeyili (si ngombwa)',
+    'Moving from': 'Uva he',
+    'Moving to': 'Ujya he',
+    'e.g. Kicukiro, near Sonatubes': 'urugero: Kicukiro, hafi ya Sonatubes',
+    'e.g. Kimironko, near the market': 'urugero: Kimironko, hafi y\'isoko',
+    'Home size': 'Ingano y\'inzu',
+    'A few items': 'Ibintu bike',
+    'Studio or 1 bedroom': 'Studio cyangwa icyumba 1',
+    '2–3 bedrooms': 'Ibyumba 2–3',
+    '4+ bedrooms': 'Ibyumba 4+',
+    'Office': 'Ibiro',
+    'Moving date (optional)': 'Itariki yo kwimuka (si ngombwa)',
+    'Not sure which truck?': 'Ntuzi imodoka ukeneye?',
+    'Suggest a truck for me': 'Mumpitiremo imodoka',
+    'We call you with the price.': 'Tuguhamagara tukubwira igiciro.',
+    'Visit my home': 'Muze kureba iwanjye',
+    '10,000 RWF, paid to our supervisor after the check-up.': '10,000 RWF, wishyura umugenzuzi wacu nyuma yo kureba.',
+    'Online meeting': 'Inama kuri interineti',
+    '30 min video call to ask questions and show us your home.': 'Ikiganiro cya videwo cy\'iminota 30 cyo kubaza ibibazo no kutwereka inzu yawe.',
+    'Anything else? (optional)': 'Hari ikindi? (si ngombwa)',
+    'e.g. 3rd floor, no lift. A piano.': 'urugero: igorofa rya 3, nta asanseri. Piyano.',
+    'Website': 'Urubuga',
+    'Send my request': 'Ohereza ubusabe bwanjye',
+    'Sending…': 'Birimo koherezwa…',
+    'Prefer WhatsApp?': 'Ukunda WhatsApp?',
+    'Send it on WhatsApp (0791 364 641)': 'Bwohereze kuri WhatsApp (0791 364 641)',
+    'To call us:': 'Kuduhamagara:',
+    '(0791 364 641 is for WhatsApp only)': '(0791 364 641 ni iya WhatsApp gusa)',
+    'Call 0733 700 075': 'Hamagara 0733 700 075',
+    'Request {ref} received.': 'Ubusabe {ref} bwakiriwe.',
+    'We\'ll call you on {phone} to confirm the price.': 'Turaguhamagara kuri {phone} tukemeza igiciro.',
+    'Guide price for this home size: {min} – {max} (truck only).': 'Igiciro cy\'icyitegererezo kuri iyi ngano y\'inzu: {min} – {max} (ikamyo gusa).',
+    'Pick a time for your 30-min meeting': 'Hitamo igihe cy\'inama yawe y\'iminota 30',
+    'We will agree a day for the home visit when we call. The visit costs 10,000 RWF, paid to our supervisor after the check-up.': 'Tuzumvikana umunsi wo kuza kureba iwawe igihe tuguhamagaye. Gusura ni 10,000 RWF, wishyura umugenzuzi wacu nyuma yo kureba.',
+    'Couldn\'t send. Please send it on WhatsApp instead.': 'Ntibyoherejwe. Nyamuneka bwohereze kuri WhatsApp.',
+
     // Hero (rides + house moving) and MOTA HomeMove section
     'MOTA / RIDES & HOUSE MOVING IN RWANDA': 'MOTA / INGENDO NO KWIMUKA MU RWANDA',
     'No more doing it the hard way.': 'Ibyari bigoye, ubu biroroshye.',
@@ -488,7 +538,7 @@
   };
 
   // Text that main.js renders itself (it translates those with t()), so the page walker leaves it alone.
-  const SKIP = '#vehicle-copy, #vehicle-link-label, .hero-typed, #map-title, #map-description, #demo-eyebrow, #demo-title, #demo-description, .demo-count, #join-title, #join-intro, #join-kicker, #join-fee, #join-description, #join-steps, #join-documents, #join-cta, #wallet-title, #wallet-description, #wallet-rows, #faq-count, #release-status, .toast, .lang-switch, script, style, code';
+  const SKIP = '#move-result, #move-error, #move-submit-label, #vehicle-copy, #vehicle-link-label, .hero-typed, #map-title, #map-description, #demo-eyebrow, #demo-title, #demo-description, .demo-count, #join-title, #join-intro, #join-kicker, #join-fee, #join-description, #join-steps, #join-documents, #join-cta, #wallet-title, #wallet-description, #wallet-rows, #faq-count, #release-status, .toast, .lang-switch, script, style, code';
   const ATTRS = ['aria-label', 'alt', 'placeholder', 'title'];
   const STORE_KEY = 'mota-lang';
   const HINT_KEY = 'mota-lang-hint-seen';
