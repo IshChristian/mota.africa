@@ -93,9 +93,11 @@
     'Couldn\'t send. Please send it on WhatsApp instead.': 'Ntibyoherejwe. Nyamuneka bwohereze kuri WhatsApp.',
 
     // Hero (rides + house moving) and MOTA HomeMove section
-    'MOTA / RIDES & HOUSE MOVING IN RWANDA': 'MOTA / INGENDO NO KWIMUKA MU RWANDA',
-    'No more doing it the hard way.': 'Ibyari bigoye, ubu biroroshye.',
-    '1. Get a ride. 2. Move your house.': '1. Bona urugendo. 2. Imuka mu nzu nshya.',
+    'Made fast.': 'Byihuse.',
+    'Made simple.': 'Nta mananiza.',
+    'Rides and': 'Ingendo',
+    'house moves.': 'no kwimuka.',
+    'Made easy.': 'Byoroshye.',
     'Get a ride': 'Bona urugendo',
     'Move your house': 'Imuka mu nzu nshya',
     'A moto or car in minutes. Moving home? MOTA HomeMove brings the right truck and loaders, with a clear price before moving day.': 'Moto cyangwa imodoka mu minota mike. Urimuka? MOTA HomeMove ikuzanira imodoka ikwiye n\'abakozi bapakira, n\'igiciro gisobanutse mbere y\'umunsi wo kwimuka.',
@@ -115,7 +117,9 @@
     'We bring the right truck.': 'Tukuzanira imodoka ikwiye.',
     'Trucks of every size, strong loaders and a clear price before moving day. Not sure which truck you need? We visit your home for free.': 'Imodoka z\'ingano zose, abakozi b\'abanyembaraga n\'igiciro gisobanutse mbere y\'umunsi wo kwimuka. Ntuzi ikamyo ukeneye? Tuza kureba iwawe ku buntu.',
     'Book a house move': 'Saba kwimuka',
-    'Call 0791 364 641': 'Hamagara 0791 364 641',
+    'Call 0733 700 075': 'Hamagara 0733 700 075',
+    'WhatsApp 0791 364 641': 'WhatsApp 0791 364 641',
+    'Calls: 0733 700 075. 0791 364 641 is for WhatsApp only.': 'Guhamagara: 0733 700 075. 0791 364 641 ni iya WhatsApp gusa.',
     'Tell us where you\'re moving from and to, and what you have': 'Tubwire aho uva n\'aho ujya, n\'ibintu ufite',
     'Choose a truck, or ask us to visit and check for free': 'Hitamo imodoka, cyangwa udusabe kuza kureba ku buntu',
     'We call you with the final price, then the truck comes on your day': 'Tuguhamagara tukubwira igiciro cya nyuma, imodoka ikaza ku munsi wawe',
@@ -486,9 +490,9 @@
     'CONTACT US': 'TUVUGISHE',
     'Need a hand?': 'Ukeneye ubufasha?',
     'Talk to us.': 'Tuvugishe.',
-    'Questions about your account, a trip or your driver wallet? Call a support line or send us an email.': 'Ufite ikibazo kuri konti yawe, urugendo cyangwa ikofi y\'umushoferi? Hamagara umurongo w\'ubufasha cyangwa utwandikire kuri imeyili.',
-    'SUPPORT LINE 1': 'UMURONGO W\'UBUFASHA 1',
-    'SUPPORT LINE 2': 'UMURONGO W\'UBUFASHA 2',
+    'Questions about your account, a trip or your driver wallet? Call our support line, message us on WhatsApp or send us an email.': 'Ufite ikibazo kuri konti yawe, urugendo cyangwa ikofi y\'umushoferi? Hamagara umurongo w\'ubufasha, utwandikire kuri WhatsApp cyangwa kuri imeyili.',
+    'CALL US': 'DUHAMAGARE',
+    'WHATSAPP ONLY': 'WHATSAPP GUSA',
     'EMAIL': 'IMEYILI',
 
     // Download section
@@ -538,7 +542,7 @@
   };
 
   // Text that main.js renders itself (it translates those with t()), so the page walker leaves it alone.
-  const SKIP = '#move-result, #move-error, #move-submit-label, #vehicle-copy, #vehicle-link-label, .hero-typed, #map-title, #map-description, #demo-eyebrow, #demo-title, #demo-description, .demo-count, #join-title, #join-intro, #join-kicker, #join-fee, #join-description, #join-steps, #join-documents, #join-cta, #wallet-title, #wallet-description, #wallet-rows, #faq-count, #release-status, .toast, .lang-switch, script, style, code';
+  const SKIP = '#move-result, #move-error, #move-submit-label, #vehicle-copy, .hero-word, #vehicle-link-label, #map-title, #map-description, #demo-eyebrow, #demo-title, #demo-description, .demo-count, #join-title, #join-intro, #join-kicker, #join-fee, #join-description, #join-steps, #join-documents, #join-cta, #wallet-title, #wallet-description, #wallet-rows, #faq-count, #release-status, .toast, .lang-switch, script, style, code';
   const ATTRS = ['aria-label', 'alt', 'placeholder', 'title'];
   const STORE_KEY = 'mota-lang';
   const HINT_KEY = 'mota-lang-hint-seen';
