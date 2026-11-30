@@ -43,8 +43,9 @@
     'Open the web app': 'Fungura porogaramu yo kuri mushakisha',
 
     // Hero (rides + house moving) and MOTA HomeMove section
-    'MOTA / RIDES & HOUSE MOVING IN RWANDA': 'MOTA / INGENDO NO KWIMUKA MU RWANDA',
-    'Rides and house moves.': 'Ingendo no kwimuka.',
+    'Rides & moving in Rwanda': 'Ingendo no kwimuka mu Rwanda',
+    'Rides and': 'Ingendo',
+    'house moves.': 'no kwimuka.',
     'Made easy.': 'Byoroshye.',
     'Get a ride': 'Bona urugendo',
     'Move your house': 'Imuka mu nzu nshya',
