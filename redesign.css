@@ -1042,6 +1042,25 @@
   color: var(--mota-dark);
   border: 1px solid #ddd;
 }
+.homemove-call i,
+.homemove-whatsapp i {
+  margin-right: 8px;
+  font-size: 1.15em;
+}
+.homemove-whatsapp {
+  background: #25d366;
+  color: #0b2e17;
+}
+.homemove-contact-note {
+  font-size: 14px !important;
+  color: #666 !important;
+  margin: 12px 0 0 !important;
+}
+.contact-icon-whatsapp {
+  background: #25d366;
+  color: #fff;
+  font-size: 26px;
+}
 .homemove-steps {
   list-style: none;
   padding: 0;
