@@ -36,7 +36,9 @@ Keep it 12–18 s: hook (4 beats) → 2–3 middle scenes → CTA (5 beats).
 Set `"brand": "mota"` for rides and drivers, or `"brand": "homemove"` for MOTA HomeMove reels.
 The end card shows the white logo on red; the corner shows the full-colour logo on a white badge, so it
 stays visible over light app screens and dark scenes. Files: `brand/`. HomeMove reels link to
-`mota.tiangroupinv.rw`; rides and drivers link to `motaapp.tiangroupinv.rw`.
+`mota.tiangroupinv.rw`; rides and drivers link to `motaapp.tiangroupinv.rw`. Without `brand`, a JSON file
+whose name contains `homemove` is treated as HomeMove (and a `motaapp` link on its end card becomes
+`mota.tiangroupinv.rw`).
 
 ## Music
 
