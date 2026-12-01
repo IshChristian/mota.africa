@@ -74,6 +74,8 @@ export type ReelProps = {
   bpm: number;
   /** 0..1, default 0.8 */
   musicVolume?: number;
+  /** Which logo to show: the MOTA logo (rides, drivers) or the MOTA HomeMove logo. */
+  brand?: "mota" | "homemove";
   /** Top progress bar + small MOTA mark. */
   showBrand?: boolean;
   scenes: Scene[];

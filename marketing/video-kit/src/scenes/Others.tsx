@@ -83,7 +83,7 @@ export const Cta: React.FC<{ scene: CtaScene }> = ({ scene }) => {
         );
       })}
       <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", textAlign: "center", padding: "0 80px" }}>
-        <Img src={staticFile("img/mota-logo.png")} style={{ width: 360, transform: `scale(${logo}) rotate(${(1 - logo) * -25}deg)`, filter: "drop-shadow(0 20px 40px rgba(0,0,0,0.3))" }} />
+        <Img src={staticFile("img/brand-cta.png")} style={{ width: 560, opacity: Math.min(1, logo), transform: `translateY(${(1 - logo) * 30}px)` }} />
         <div style={{ color: "#fff", fontSize: 96, fontWeight: 800, letterSpacing: -3, lineHeight: 1.05, marginTop: 50, opacity: title, transform: `translateY(${(1 - title) * 40}px)` }}>{scene.title}</div>
         <div
           style={{

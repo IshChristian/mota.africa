@@ -37,6 +37,15 @@ if (!fs.existsSync(path.join(here, "public", "audio", "beat-amapiano.wav"))) {
 }
 
 const inputProps = JSON.parse(fs.readFileSync(propsFile, "utf8"));
+// Logo for this reel: MOTA (rides, drivers) or MOTA HomeMove. White version on the red end card,
+// full-colour version on the white badge in the corner.
+// No "brand" in the JSON: a file name with "homemove" (e.g. v3-en-homemove.json) means HomeMove.
+const brand = (inputProps.brand || (/homemove/i.test(path.basename(propsFile)) ? "homemove" : "mota")) === "homemove" ? "homemove" : "mota";
+// HomeMove reels always send people to the website, not the web app.
+if (brand === "homemove") for (const s of inputProps.scenes) if (s.type === "cta" && /motaapp\.tiangroupinv\.rw/.test(s.url || "")) s.url = "mota.tiangroupinv.rw";
+console.log(`logo: ${brand}`);
+fs.copyFileSync(path.join(here, "brand", `${brand}-white.png`), path.join(img, "brand-cta.png"));
+fs.copyFileSync(path.join(here, "brand", `${brand}-color.png`), path.join(img, "brand-mark.png"));
 for (const s of inputProps.scenes) {
   if (s.image && !fs.existsSync(path.join(img, s.image))) throw new Error(`Missing image public/img/${s.image}`);
 }
