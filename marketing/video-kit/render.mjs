@@ -37,6 +37,11 @@ if (!fs.existsSync(path.join(here, "public", "audio", "beat-amapiano.wav"))) {
 }
 
 const inputProps = JSON.parse(fs.readFileSync(propsFile, "utf8"));
+// Logo for this reel: MOTA (rides, drivers) or MOTA HomeMove. White version on the red end card,
+// full-colour version on the white badge in the corner.
+const brand = inputProps.brand === "homemove" ? "homemove" : "mota";
+fs.copyFileSync(path.join(here, "brand", `${brand}-white.png`), path.join(img, "brand-cta.png"));
+fs.copyFileSync(path.join(here, "brand", `${brand}-color.png`), path.join(img, "brand-mark.png"));
 for (const s of inputProps.scenes) {
   if (s.image && !fs.existsSync(path.join(img, s.image))) throw new Error(`Missing image public/img/${s.image}`);
 }
