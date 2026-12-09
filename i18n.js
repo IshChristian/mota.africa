@@ -537,6 +537,21 @@
     'The Android download link is not available yet. Please check back soon.': 'Umuyoboro wo kuramo iya Android ntuboneka. Uzagaruke vuba.',
     'The iPhone version is not available yet. Please check back soon.': 'Iya iPhone ntiraboneka. Uzagaruke vuba.',
 
+    // Google Play testers card
+    'NEW · GOOGLE PLAY': 'BISHYA · GOOGLE PLAY',
+    'Be one of our first testers': 'Ba umwe mu bagerageza ba mbere',
+    'Get MOTA from the Google Play Store before everyone else. It\'s free. Updates come by themselves, and you help us make MOTA better.': 'Bona MOTA kuri Google Play Store mbere y\'abandi. Ni ubuntu. Ivugururwa ryizana ubwaryo, kandi udufasha kunoza MOTA.',
+    'You need an Android phone and a Gmail (Google) account. Use the same Gmail account for both steps.': 'Ukeneye telefoni ya Android na konti ya Gmail (Google). Koresha konti ya Gmail imwe mu ntambwe zombi.',
+    'Join our testers group': 'Injira mu itsinda ry\'abagerageza',
+    'Open the group and tap “Join group”. Sign in with the Gmail account that is on your phone.': 'Fungura itsinda ukande “Join group”. Injira ukoresheje konti ya Gmail iri muri telefoni yawe.',
+    'Join the group →': 'Injira mu itsinda →',
+    'Group email:': 'Imeyili y\'itsinda:',
+    'Accept the invitation': 'Emera ubutumire',
+    'Open the tester link and tap “Accept invite” or “Become a tester”. If it says you are not allowed yet, wait 5 minutes and try again.': 'Fungura umuyoboro w\'abagerageza ukande “Accept invite” cyangwa “Become a tester”. Niba bivuze ko utaremererwa, tegereza iminota 5 wongere ugerageze.',
+    'Open tester link →': 'Fungura umuyoboro w\'abagerageza →',
+    'Install from Google Play': 'Yishyireho uvuye kuri Google Play',
+    'Tap “Download it on Google Play”, then Install. Open MOTA and sign up with your phone number.': 'Kanda “Download it on Google Play”, hanyuma Install. Fungura MOTA wiyandikishe ukoresheje nimero ya telefoni yawe.',
+
     // Footer
     'PRODUCT': 'SERIVISI',
     'MOTA experience': 'Ubunararibonye bwa MOTA',
