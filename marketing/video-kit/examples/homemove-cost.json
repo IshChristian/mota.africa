@@ -1,4 +1,5 @@
 {
+  "brand": "homemove",
   "music": "beat-amapiano.wav",
   "bpm": 112,
   "scenes": [
@@ -41,7 +42,7 @@
       "type": "cta",
       "title": "Move your house the easy way",
       "button": "Book a move",
-      "url": "motaapp.tiangroupinv.rw",
+      "url": "mota.tiangroupinv.rw",
       "phone": "0791 364 641",
       "beats": 6,
       "transition": "iris"

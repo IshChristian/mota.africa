@@ -70,7 +70,7 @@ const BrandBar: React.FC = () => {
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       <div style={{ position: "absolute", top: 0, left: 0, height: 10, width: `${(frame / durationInFrames) * 100}%`, background: RED }} />
-      <Img src={staticFile("img/mota-logo.png")} style={{ position: "absolute", top: 80, right: 60, width: 130, opacity: 0.9 }} />
+      <div style={{ position: "absolute", top: 70, right: 50, background: "#fff", borderRadius: 22, padding: "14px 22px", boxShadow: "0 8px 24px rgba(0,0,0,0.18)" }}><Img src={staticFile("img/brand-mark.png")} style={{ display: "block", width: 190 }} /></div>
     </AbsoluteFill>
   );
 };
