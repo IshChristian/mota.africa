@@ -552,6 +552,9 @@
     'Install from Google Play': 'Yishyireho uvuye kuri Google Play',
     'Open MOTA on Google Play on your phone and tap Install. Then open the app and sign up with your phone number.': 'Fungura MOTA kuri Google Play muri telefoni yawe ukande Install. Hanyuma ufungure porogaramu wiyandikishe ukoresheje nimero ya telefoni yawe.',
     'Get it on Google Play →': 'Yibone kuri Google Play →',
+    'Leave a review or feedback': 'Tanga isuzuma cyangwa igitekerezo',
+    'After you try MOTA, open it on Google Play and rate it with stars, or write what we should fix. As a tester you can also send us private feedback there. It helps us a lot.': 'Numara kugerageza MOTA, yifungure kuri Google Play uyihe inyenyeri, cyangwa wandike icyo twakosora. Nk\'ugerageza, ushobora no kutwoherereza igitekerezo cyihariye aho ngaho. Bidufasha cyane.',
+    'Leave a review on Google Play →': 'Tanga isuzuma kuri Google Play →',
 
     // Footer
     'PRODUCT': 'SERIVISI',
