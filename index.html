@@ -51,29 +51,98 @@
           "@type": "Organization",
           "@id": "https://mota.tiangroupinv.rw/#organization",
           "name": "MOTA",
-          "legalName": "MOTA Digital",
           "url": "https://mota.tiangroupinv.rw/",
           "logo": "https://mota.tiangroupinv.rw/assets/icon-512.png",
-          "description": "MOTA is a moto and car ride app for riders and drivers in Rwanda.",
-          "areaServed": { "@type": "Country", "name": "Rwanda" },
-          "parentOrganization": { "@type": "Organization", "name": "Tian Group", "url": "https://tiangroupinv.rw" }
+          "description": "MOTA is a ride and house-moving app in Rwanda: moto and car rides in Kigali for riders and drivers, and MOTA HomeMove for house moves with trucks and loaders.",
+          "areaServed": {
+            "@type": "Country",
+            "name": "Rwanda"
+          },
+          "parentOrganization": {
+            "@type": "Organization",
+            "@id": "https://tiangroupinv.rw/#organization",
+            "name": "Tian Group Innovation Ltd",
+            "alternateName": "Tian Group",
+            "legalName": "Tian Group Innovation Ltd",
+            "url": "https://tiangroupinv.rw/",
+            "taxID": "128135743",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Kigali",
+              "addressCountry": "RW"
+            },
+            "email": "tiangroupinnovation@gmail.com"
+          },
+          "alternateName": [
+            "MOTA Rwanda",
+            "MOTA HomeMove"
+          ],
+          "email": "tiangroupinnovation@gmail.com",
+          "telephone": "+250733700075",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Kigali",
+            "addressCountry": "RW"
+          },
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "contactType": "customer support",
+              "telephone": "+250733700075",
+              "areaServed": "RW",
+              "availableLanguage": [
+                "en",
+                "rw"
+              ]
+            },
+            {
+              "@type": "ContactPoint",
+              "contactType": "customer support",
+              "url": "https://wa.me/250791364641",
+              "description": "WhatsApp only",
+              "areaServed": "RW",
+              "availableLanguage": [
+                "en",
+                "rw"
+              ]
+            }
+          ]
         },
         {
           "@type": "WebSite",
           "@id": "https://mota.tiangroupinv.rw/#website",
           "url": "https://mota.tiangroupinv.rw/",
           "name": "MOTA",
-          "inLanguage": ["en", "rw"],
-          "publisher": { "@id": "https://mota.tiangroupinv.rw/#organization" }
+          "inLanguage": [
+            "en",
+            "rw"
+          ],
+          "publisher": {
+            "@id": "https://mota.tiangroupinv.rw/#organization"
+          }
         },
         {
           "@type": "TaxiService",
           "@id": "https://mota.tiangroupinv.rw/#service",
           "name": "MOTA moto and car rides",
           "serviceType": "Moto taxi and car ride booking",
-          "provider": { "@id": "https://mota.tiangroupinv.rw/#organization" },
-          "areaServed": [{ "@type": "City", "name": "Kigali" }, { "@type": "Country", "name": "Rwanda" }],
-          "availableChannel": { "@type": "ServiceChannel", "serviceUrl": "https://motaapp.tiangroupinv.rw" }
+          "provider": {
+            "@id": "https://mota.tiangroupinv.rw/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kigali"
+            },
+            {
+              "@type": "Country",
+              "name": "Rwanda"
+            }
+          ],
+          "availableChannel": {
+            "@type": "ServiceChannel",
+            "serviceUrl": "https://motaapp.tiangroupinv.rw"
+          }
         },
         {
           "@type": "MovingCompany",
@@ -84,8 +153,19 @@
           "telephone": "+250733700075",
           "image": "https://mota.tiangroupinv.rw/assets/homemove/large.jpg",
           "priceRange": "25,000–300,000 RWF",
-          "areaServed": [{ "@type": "City", "name": "Kigali" }, { "@type": "Country", "name": "Rwanda" }],
-          "parentOrganization": { "@id": "https://mota.tiangroupinv.rw/#organization" }
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kigali"
+            },
+            {
+              "@type": "Country",
+              "name": "Rwanda"
+            }
+          ],
+          "parentOrganization": {
+            "@id": "https://mota.tiangroupinv.rw/#organization"
+          }
         },
         {
           "@type": "WebApplication",
@@ -95,19 +175,68 @@
           "applicationCategory": "TravelApplication",
           "operatingSystem": "Web browser, Android",
           "browserRequirements": "Requires JavaScript",
-          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RWF", "description": "Free rider registration" },
-          "publisher": { "@id": "https://mota.tiangroupinv.rw/#organization" }
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "RWF",
+            "description": "Free rider registration"
+          },
+          "publisher": {
+            "@id": "https://mota.tiangroupinv.rw/#organization"
+          }
         },
         {
           "@type": "FAQPage",
           "@id": "https://mota.tiangroupinv.rw/#faq",
           "mainEntity": [
-            { "@type": "Question", "name": "How do I get started with MOTA?", "acceptedAnswer": { "@type": "Answer", "text": "Register, verify your phone and complete the personal documents requested in the app. Drivers also complete vehicle verification, registration payment and account review. Email verification is optional." } },
-            { "@type": "Question", "name": "Do riders pay a registration fee?", "acceptedAnswer": { "@type": "Answer", "text": "No. Riders do not pay a registration fee. The driver registration fee is 5,000 RWF." } },
-            { "@type": "Question", "name": "Which documents do drivers need?", "acceptedAnswer": { "@type": "Answer", "text": "Personal identity documents and a selfie, driving licence, transport permit, insurance, vehicle registration and technical inspection. The driver vocational card is optional. Use the app to see the full requirements and document expiry dates." } },
-            { "@type": "Question", "name": "How do driver withdrawals work?", "acceptedAnswer": { "@type": "Answer", "text": "Submit a withdrawal request from your driver wallet. Requests stay queued until queued payouts meet the provider minimum of 10,000 RWF. Track the payout status in your account; timing depends on the payment provider." } },
-            { "@type": "Question", "name": "What should I prepare before uploading documents?", "acceptedAnswer": { "@type": "Answer", "text": "Use clear, readable files, including both sides of your identity document where requested. Follow the size and format guidance in the app. Check that each upload is confirmed before submitting your verification." } },
-            { "@type": "Question", "name": "Where can I download MOTA?", "acceptedAnswer": { "@type": "Answer", "text": "Open MOTA in any browser at motaapp.tiangroupinv.rw, or install the Android app from the download section of mota.tiangroupinv.rw." } }
+            {
+              "@type": "Question",
+              "name": "How do I get started with MOTA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Register, verify your phone and complete the personal documents requested in the app. Drivers also complete vehicle verification, registration payment and account review. Email verification is optional."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do riders pay a registration fee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Riders do not pay a registration fee. The driver registration fee is 5,000 RWF."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which documents do drivers need?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Personal identity documents and a selfie, driving licence, transport permit, insurance, vehicle registration and technical inspection. The driver vocational card is optional. Use the app to see the full requirements and document expiry dates."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do driver withdrawals work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Submit a withdrawal request from your driver wallet. Requests stay queued until queued payouts meet the provider minimum of 10,000 RWF. Track the payout status in your account; timing depends on the payment provider."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What should I prepare before uploading documents?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Use clear, readable files, including both sides of your identity document where requested. Follow the size and format guidance in the app. Check that each upload is confirmed before submitting your verification."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where can I download MOTA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Open MOTA in any browser at motaapp.tiangroupinv.rw, or install the Android app from the download section of mota.tiangroupinv.rw."
+              }
+            }
           ]
         }
       ]
