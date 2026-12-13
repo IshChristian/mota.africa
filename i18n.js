@@ -627,21 +627,17 @@
     return preferred.some(code => /^rw\b/i.test(code || '')) ? 'rw' : 'en';
   }
 
-  // Search engines index /?lang=rw as the Kinyarwanda page (see hreflang in index.html), so that URL
-  // points its canonical at itself. Visitors who only switch language keep the English canonical.
-  const RW_URL = 'https://mota.tiangroupinv.rw/?lang=rw';
+  // The canonical URL is always the English page (/): ?lang=rw serves the same HTML and only
+  // switches language in the browser, so it is not a separate page for search engines.
+  // Only the description and og:locale follow the language for people sharing the page.
   const seoOriginals = {};
   function syncSeo() {
-    let fromUrl = null;
-    try { fromUrl = new URLSearchParams(window.location.search).get('lang'); } catch (e) {}
-    const rwPage = fromUrl === 'rw' && lang === 'rw';
-    [['link[rel="canonical"]', 'href', RW_URL], ['meta[property="og:url"]', 'content', RW_URL],
-     ['meta[name="description"]', 'content', null], ['meta[property="og:locale"]', 'content', 'rw_RW']].forEach(([sel, attr, rwValue]) => {
+    [['meta[name="description"]', 'content', null], ['meta[property="og:locale"]', 'content', 'rw_RW']].forEach(([sel, attr, rwValue]) => {
       const el = document.querySelector(sel);
       if (!el) return;
       if (!(sel in seoOriginals)) seoOriginals[sel] = el.getAttribute(attr);
       const original = seoOriginals[sel];
-      el.setAttribute(attr, lang === 'rw' && rwValue === null ? t(original) : rwPage && rwValue ? rwValue : original);
+      el.setAttribute(attr, lang !== 'rw' ? original : rwValue === null ? t(original) : rwValue);
     });
   }
 
